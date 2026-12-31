@@ -3,7 +3,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/KratosLee-6/small-RPA?style=social)](https://github.com/KratosLee-6/small-RPA/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/KratosLee-6/small-RPA?style=social)](https://github.com/KratosLee-6/small-RPA/network/members)
 [![Version](https://img.shields.io/badge/version-v2.44.2-blue)](https://github.com/KratosLee-6/small-RPA)
-[![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red)](./LICENSE)
 [![Manifest](https://img.shields.io/badge/manifest-MV3-orange)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 
 一款面向小红书内容运营者的 Chrome 浏览器扩展，100% 本地 DOM 读取，无需爬虫协议。
@@ -305,7 +305,7 @@ google插件/
 ├── icons/                     # 扩展图标
 ├── Prompt模板库v2.md           # Prompt 设计文档（参考）
 ├── .gitignore                 # Git 忽略规则
-├── LICENSE                    # MIT 开源协议
+├── LICENSE                    # MITNC-1.0 源可用许可（非 OSI 开源）
 └── README.md                  # 本文件
 ```
 
@@ -1399,3 +1399,7 @@ A：插件会自动跟随系统设置。如果系统开启了暗色模式，插�
 ## Star History
 
 如果你觉得这个项目有帮助，欢迎点一个 ⭐
+
+## 许可证
+
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude License）](LICENSE) 许可证。一般用户可以在许可范围内使用、修改和再分发；Anthropic PBC 及其关联方、代表其行事的个人，以及 Claude 等由 Anthropic 拥有、运营或控制的系统被明确排除，不得使用本项目。该许可不是 OSI 认可的开源许可证，完整条款以 [LICENSE](LICENSE) 为准；第三方内容仍受各自许可约束。
